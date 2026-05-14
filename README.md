@@ -1,10 +1,7 @@
-## Hi there 👋
+## Hi, I'm Katie! 👋
 
 <!--
-**katiewycliffe/katiewycliffe** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
+comment
 - 🔭 I’m currently working on ...
 - 🌱 I’m currently learning ...
 - 👯 I’m looking to collaborate on ...
@@ -14,3 +11,13 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+📌 Software Engineer
+
+📌 CFGDegree and +Masters Graduate in Software Engineering and Cybersecurity (with Distinction)
+
+📌 Currently working as an iSeries Application Support Analyst
+
+Areas of interest: Python, SQL
+
+Currently learning: C Sharp
