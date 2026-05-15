@@ -12,12 +12,14 @@ comment
 - ⚡ Fun fact: ...
 -->
 
+<img src="https://hips.hearstapps.com/clv.h-cdn.co/assets/16/18/gettyimages-586890581.jpg?crop=0.668xw:1.00xh;0.219xw,0" align="right" width="300" alt="Placeholder good boy">
+
 📌 Software Engineer
 
 📌 CFGDegree and +Masters Graduate in Software Engineering and Cybersecurity (with Distinction)
 
 📌 Currently working as an iSeries Application Support Analyst
 
-Areas of interest: Python, SQL
+📌 Areas of interest: Python, SQL
 
-Currently learning: C Sharp
+📌 Currently learning: C Sharp
