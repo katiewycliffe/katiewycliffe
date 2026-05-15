@@ -12,7 +12,7 @@ comment
 - ⚡ Fun fact: ...
 -->
 
-<img src="https://hips.hearstapps.com/clv.h-cdn.co/assets/16/18/gettyimages-586890581.jpg?crop=0.668xw:1.00xh;0.219xw,0" align="right" width="300" alt="Placeholder good boy">
+<img src="https://github.com/katiewycliffe/katiewycliffe/blob/main/myownsprite.gif" align="right" width="300" alt="Self-made pixel art of book stack and steaming mug">
 
 📌 Software Engineer
 
